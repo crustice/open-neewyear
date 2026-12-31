@@ -48,14 +48,14 @@ let typingRunId = 0;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happy New Year, My Favorite Person!",
+  salutation: "My dearest Kasaa,",
   para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
+    "Jika ada satu hal yang paling ingin aku syukuri dari tahun 2026, maka itu adalah pertemuanku denganmu. Dari sekian banyak kemungkinan dan persimpangan yang bisa saja kita lewati, semesta memilih untuk mempertemukan dua insan ini dalam satu cerita yang begitu indah. Thank you for coming into my life, for making ordinary days feel extraordinary, and for turning this year into one of the loveliest chapters I have ever lived. Aku tidak pernah menyangka bahwa seseorang bisa membawa begitu banyak warna ke dalam hari-hariku, sampai akhirnya aku menemukan itu semua dalam dirimu.",
   para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
+    "Terima kasih sudah menjadi alasan di balik begitu banyak tawaku, sudah mencintaiku dengan cara yang begitu hebat, tulus, dan luar biasa. Thank you for every little thing you do, for your endless affection, your patience, and for making me feel loved in ways I never knew I needed. Aku harap kamu tahu betapa berharganya dirimu bagiku. Kebaikanmu, perhatianmu, bahkan hal-hal sederhana yang mungkin tidak pernah kamu anggap istimewa, selalu punya tempat tersendiri di hatiku. If I could turn all my gratitude into words, I don't think even a thousand letters would ever be enough to describe how lucky I feel to have you.",
   para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+    "And as we welcome another year, I wish to keep finding you in every tomorrow. Semoga tahun-tahun berikutnya masih memberi kita kesempatan untuk menciptakan lebih banyak cerita, menertawakan hal-hal kecil, berbagi kisah tanpa mengenal waktu, dan saling menyayangi dengan cara yang tak pernah kehilangan ketulusannya. I don't know what the future holds, but I'm truly grateful that I got to meet you in this lifetime, in this year, and in this beautiful little story of ours. Thank you for being you, my favorite person. Here's to us, and to all the beautiful days yet to come. I love you, endlessly.",
+  signature: "Luca",
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
